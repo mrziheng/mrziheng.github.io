@@ -101,33 +101,4 @@ sections:
       # Reduce spacing
       spacing:
         padding: [0, 0, 0, 0]
-  - block: resume-experience
-    content:
-      username: admin
-    design:
-      # Hugo date format
-      date_format: 'January 2006'
-      # Education or Experience section first?
-      is_education_first: false
-  - block: resume-skills
-    content:
-      title: Skills
-      text: ''
-      username: admin
-    design:
-      columns: '1'
-  - block: resume-awards
-    content:
-      title: Awards
-      text: ''
-      username: admin
-    design:
-      columns: '1'
-  #- block: resume-languages
-  #  content:
-  #    title: Languages
-  #    text: ''
-  #    username: admin
-  #  design:
-  #    columns: '1'
 ---

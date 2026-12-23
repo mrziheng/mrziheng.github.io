@@ -1,4 +1,5 @@
 .codex_tmp/
+/data/private/
 web/.hugo_build.lock
 web/hugo_stats.json
 web/public/
